@@ -116,16 +116,12 @@
   <img src="https://img.shields.io/badge/Gmail-shivakumar.jalla56%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/shiva-kumar-jalla/">
-  <img src="https://img.shields.io/badge/LinkedIn-Shiva_Kumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<a href="https://x.com/Jalla_SK">
+  <img src="https://img.shields.io/badge/X-Jalla__SK-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
 &nbsp;
-<a href="https://leetcode.com/u/JallaSK/">
-  <img src="https://img.shields.io/badge/LeetCode-JallaSK-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-</a>
-&nbsp;
-<a href="https://github.com/JallaSK">
-  <img src="https://img.shields.io/badge/GitHub-JallaSK-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<a href="https://wa.me/919390221366">
+  <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Chat" />
 </a>
 
 <br/><br/>
