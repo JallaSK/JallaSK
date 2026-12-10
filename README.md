@@ -117,11 +117,12 @@
 </a>
 &nbsp;
 <a href="https://x.com/Jalla_SK">
-  <img src="https://img.shields.io/badge/X-Jalla__SK-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+   <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Chat" />
+
 </a>
 &nbsp;
 <a href="https://wa.me/919390221366">
-  <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Chat" />
+   <img src="https://img.shields.io/badge/X-Jalla__SK-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
 
 <br/><br/>
