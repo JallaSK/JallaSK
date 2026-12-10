@@ -112,18 +112,20 @@
 
 <p>I am always open to discussing new opportunities, full-stack projects, or innovative tech ideas.</p>
 
+<a href="https://x.com/Jalla_SK"> 
+   <img src="https://img.shields.io/badge/X-Jalla__SK-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+&nbsp;
 <a href="mailto:shivakumar.jalla56@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-shivakumar.jalla56%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 &nbsp;
-<a href="https://x.com/Jalla_SK">
+<a href="https://wa.me/919390221366">
    <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Chat" />
 
 </a>
-&nbsp;
-<a href="https://wa.me/919390221366">
-   <img src="https://img.shields.io/badge/X-Jalla__SK-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-</a>
+
+
 
 <br/><br/>
 
